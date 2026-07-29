@@ -44,8 +44,5 @@ Here are the key outputs generated from the RapidMiner process:
 *Figure 2: Improved confusion matrix and metrics after changing kernel to 'anova' and C to '1'.*
 ![Optimized SVM Results](svm_results_optimized.png)
 
-### 3. Top Sentiment Drivers
-*Figure 3: Feature weights showing top positive and negative words influencing the model.*
-| Top Negative Words | Top Positive Words |
 | :--- | :--- |
 | ![Negative Words](top_negative_words.png) | ![Positive Words](top_positive_words.png) |
