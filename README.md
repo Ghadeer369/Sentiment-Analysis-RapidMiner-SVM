@@ -48,6 +48,6 @@ The model identified the following key negative words with the highest feature w
 ---
 
 ## 📁 Repository Contents
-- **`Proj_Ghadeer.pdf`**: The complete lab assignment document including all questions, answers, and detailed step-by-step screenshots.
+The complete lab assignment document including all questions, answers, and detailed step-by-step screenshots.
 - **`svm_results_baseline.png`**: Baseline confusion matrix and metrics.
 - **`svm_results_optimized.png`**: Optimized confusion matrix and metrics after parameter tuning.
